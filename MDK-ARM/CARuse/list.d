@@ -1,0 +1,12 @@
+caruse\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/list.c
+caruse\list.o: D:\538\ARM\ARMCC\Bin\..\include\stdlib.h
+caruse\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+caruse\list.o: D:\538\ARM\ARMCC\Bin\..\include\stddef.h
+caruse\list.o: D:\538\ARM\ARMCC\Bin\..\include\stdint.h
+caruse\list.o: ../Core/Inc/FreeRTOSConfig.h
+caruse\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+caruse\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+caruse\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+caruse\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+caruse\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+caruse\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
